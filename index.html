@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ArtiFlix · Cine hecho con IA, curado</title>
+  <meta name="description" content="ArtiFlix: una selección curada de cortos y series hechos con inteligencia artificial. Solo lo que vale la pena ver." />
+  <meta property="og:title" content="ArtiFlix · Cine hecho con IA, curado" />
+  <meta property="og:description" content="Una selección curada de cortos y series hechos con IA. Solo lo que vale la pena ver." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='40' font-weight='900' text-anchor='middle' fill='%23e50914'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#/">ARTIFLIX</a>
+    <nav class="nav" id="nav"></nav>
+    <input id="search" class="search" type="search" placeholder="Buscar título, creador o herramienta" aria-label="Buscar" />
+  </header>
+
+  <main id="app"></main>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close" id="close" aria-label="Cerrar">✕</button>
+      <div id="player" class="player"></div>
+      <div class="modal-info">
+        <h2 id="modal-title"></h2>
+        <p id="modal-meta" class="meta"></p>
+        <p id="modal-desc"></p>
+        <p class="links"><a id="modal-orig" target="_blank" rel="noopener">Ver la publicación original</a> · <a id="modal-creator" target="_blank" rel="noopener">Seguir al creador</a></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <p><strong>ArtiFlix</strong> es una selección curada a mano de cine y series hechos con IA. Cada video se muestra embebido desde su publicación original y pertenece a su creador.</p>
+    <p>¿Sos creador y querés que agreguemos, corrijamos o saquemos algo? <a href="https://github.com/missingus3r/artiflix/issues" target="_blank" rel="noopener">Escribinos</a>.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

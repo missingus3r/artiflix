@@ -1,0 +1,48 @@
+{
+  "updated": "2026-12-19",
+  "genres": [
+    {"key": "anime", "name": "Anime y fan films"},
+    {"key": "scifi", "name": "Ciencia ficción"},
+    {"key": "terror", "name": "Terror"},
+    {"key": "comedia", "name": "Comedia"},
+    {"key": "cortos", "name": "Cortos"}
+  ],
+  "items": [
+    {
+      "id": "DhGyz5fu6wj",
+      "title": "Beerus visits Earth",
+      "creator": "dreamchase.ai",
+      "creatorName": "Dreamchase",
+      "creatorUrl": "https://www.instagram.com/dreamchase.ai/",
+      "tool": "Higgsfield",
+      "genre": "anime",
+      "duration": "0:45",
+      "date": "2026-12-18",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DhGyz5fu6wj/",
+      "embed": "https://www.instagram.com/reel/DhGyz5fu6wj/embed/",
+      "poster": "assets/posters/DhGyz5fu6wj.jpg",
+      "restricted": false,
+      "featured": true,
+      "description": "El dios de la destrucción baja a la Tierra. Un fan film animado hecho íntegramente con IA."
+    },
+    {
+      "id": "DhDxPkZKvdD",
+      "title": "Reel de teguh_kreatif",
+      "creator": "teguh_kreatif",
+      "creatorName": "teguh_kreatif",
+      "creatorUrl": "https://www.instagram.com/teguh_kreatif/",
+      "tool": "",
+      "genre": "cortos",
+      "duration": "",
+      "date": "",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DhDxPkZKvdD/",
+      "embed": "https://www.instagram.com/reel/DhDxPkZKvdD/embed/",
+      "poster": "",
+      "restricted": true,
+      "featured": false,
+      "description": "Instagram marca este video con restricción de edad: solo se puede ver con una cuenta, directamente en Instagram."
+    }
+  ]
+}
