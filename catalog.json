@@ -24,6 +24,25 @@
   ],
   "items": [
     {
+      "id": "DhIocEZtJYk",
+      "title": "Let Whis Enjoy His Tea",
+      "creator": "dreamchase.ai",
+      "creatorName": "Dreamchase",
+      "creatorUrl": "https://www.instagram.com/dreamchase.ai/",
+      "tool": "Higgsfield",
+      "genre": "anime",
+      "duration": "0:48",
+      "date": "2026-12-19",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DhIocEZtJYk/",
+      "embed": "https://www.instagram.com/reel/DhIocEZtJYk/embed/",
+      "poster": "assets/posters/DhIocEZtJYk.jpg",
+      "restricted": false,
+      "featured": true,
+      "orientation": "landscape",
+      "description": "Whis toma su té tranquilo en medio de una ciudad destruida. Otro fan film de Dragon Ball de Dreamchase, el de Beerus visits Earth."
+    },
+    {
       "id": "DhGyz5fu6wj",
       "title": "Beerus visits Earth",
       "creator": "dreamchase.ai",
@@ -38,7 +57,7 @@
       "embed": "https://www.instagram.com/reel/DhGyz5fu6wj/embed/",
       "poster": "assets/posters/DhGyz5fu6wj.jpg",
       "restricted": false,
-      "featured": true,
+      "featured": false,
       "description": "El dios de la destrucción baja a la Tierra. Un fan film animado hecho íntegramente con IA."
     },
     {
