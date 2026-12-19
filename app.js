@@ -103,7 +103,8 @@
         "<p>Instagram marca este video con restricción de edad y no deja reproducirlo fuera de su app sin iniciar sesión.</p>" +
         '<a class="btn play" href="' + esc(it.url) + '" target="_blank" rel="noopener">Verlo en Instagram</a></div>';
     } else {
-      player.innerHTML = '<iframe src="' + esc(it.embed) + '" allowfullscreen loading="lazy" scrolling="no" title="' + esc(it.title) + '"></iframe>';
+      var wide = it.platform === "youtube" || it.orientation === "landscape";
+      player.innerHTML = '<iframe class="' + (wide ? "wide" : "tall") + '" src="' + esc(it.embed) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" scrolling="no" title="' + esc(it.title) + '"></iframe>';
     }
     document.getElementById("modal-title").textContent = it.title;
     document.getElementById("modal-meta").textContent = [it.creatorName || it.creator, genreName(it.genre), it.tool ? "Hecho con " + it.tool : "", it.duration, fmtDate(it.date)].filter(Boolean).join(" · ");
