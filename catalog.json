@@ -1,11 +1,26 @@
 {
   "updated": "2026-12-19",
   "genres": [
-    {"key": "anime", "name": "Anime y fan films"},
-    {"key": "scifi", "name": "Ciencia ficción"},
-    {"key": "terror", "name": "Terror"},
-    {"key": "comedia", "name": "Comedia"},
-    {"key": "cortos", "name": "Cortos"}
+    {
+      "key": "anime",
+      "name": "Anime y fan films"
+    },
+    {
+      "key": "scifi",
+      "name": "Ciencia ficción"
+    },
+    {
+      "key": "terror",
+      "name": "Terror"
+    },
+    {
+      "key": "comedia",
+      "name": "Comedia"
+    },
+    {
+      "key": "cortos",
+      "name": "Cortos"
+    }
   ],
   "items": [
     {
@@ -43,6 +58,44 @@
       "restricted": true,
       "featured": false,
       "description": "Instagram marca este video con restricción de edad: solo se puede ver con una cuenta, directamente en Instagram."
+    }
+  ],
+  "platforms": [
+    {
+      "name": "Watch AI Short Films",
+      "url": "https://watchaishortfilms.com/",
+      "kind": "Curaduría",
+      "desc": "Cortos hechos con IA elegidos a mano, gratis, etiquetados por herramienta (Seedance, Sora, Runway, Kling, Veo)."
+    },
+    {
+      "name": "CriticWise AI Cinema",
+      "url": "https://criticwise.com/ai-cinema",
+      "kind": "Curaduría",
+      "desc": "Programa curado de cortos con IA de 2026 que se reproducen desde su publicación original en YouTube."
+    },
+    {
+      "name": "AiSTREAM",
+      "url": "https://aistream.world/",
+      "kind": "Streaming",
+      "desc": "Series, películas, cortos y podcasts creados con herramientas como Runway, Sora y Pika."
+    },
+    {
+      "name": "Viztok",
+      "url": "https://www.viztok.com/",
+      "kind": "Streaming",
+      "desc": "Series y películas cortas hechas con IA, con reparto de ingresos para los creadores."
+    },
+    {
+      "name": "Showrunner",
+      "url": "https://www.tomsguide.com/ai/amazon-backed-showrunner-launches-netflix-of-ai-platform-and-you-can-star-in-your-own-show",
+      "kind": "Generativa",
+      "desc": "De Fable, con respaldo de Amazon: se presenta como el \"Netflix de la IA\" y deja que el público genere sus propios episodios."
+    },
+    {
+      "name": "Artlist TV",
+      "url": "https://petapixel.com/2026/05/27/a-streaming-service-made-up-entirely-of-ai-generated-shows-is-about-to-launch/",
+      "kind": "Streaming",
+      "desc": "Plataforma de Artlist anunciada en mayo de 2026, hecha solo con shows generados con IA."
     }
   ]
 }

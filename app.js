@@ -52,7 +52,17 @@
         return DATA.items.some(function (i) { return i.genre === g.key; });
       }).map(function (g) {
         return '<a href="#/genero/' + g.key + '" class="' + (route === "genero/" + g.key ? "on" : "") + '">' + esc(g.name) + "</a>";
-      }).join("");
+      }).join("") +
+      ((DATA.platforms || []).length ? '<a href="#/plataformas" class="' + (route === "plataformas" ? "on" : "") + '">Otras plataformas</a>' : "");
+  };
+
+  var platformsSection = function () {
+    var ps = DATA.platforms || [];
+    if (!ps.length) return "";
+    return '<section class="row plats"><h3>Otras plataformas</h3><p class="note">Otros sitios que también reúnen cine hecho con IA. No tenemos relación con ellos.</p><div class="pgrid">' +
+      ps.map(function (p) {
+        return '<a class="plat" href="' + esc(p.url) + '" target="_blank" rel="noopener"><span class="kind">' + esc(p.kind) + "</span><strong>" + esc(p.name) + "</strong><span>" + esc(p.desc) + "</span></a>";
+      }).join("") + "</div></section>";
   };
 
   var grid = function (head, sub, items) {
@@ -78,6 +88,10 @@
       app.innerHTML = grid(genreName(k), "", items.filter(function (i) { return i.genre === k; }));
       return;
     }
+    if (route === "plataformas") {
+      app.innerHTML = platformsSection();
+      return;
+    }
     if (route.indexOf("creador/") === 0) {
       var c = route.slice(8);
       var mine = items.filter(function (i) { return i.creator === c; });
@@ -91,7 +105,7 @@
     DATA.genres.forEach(function (g) {
       html += row(g.name, items.filter(function (i) { return i.genre === g.key; }));
     });
-    app.innerHTML = html;
+    app.innerHTML = html + platformsSection();
   };
 
   var open = function (id) {
