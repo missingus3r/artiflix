@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-25",
   "genres": [
     {
       "key": "anime",
@@ -23,6 +23,25 @@
     }
   ],
   "items": [
+    {
+      "id": "2135367155864711463",
+      "title": "Aliens Bought Earth",
+      "creator": "Chandan_blaster",
+      "creatorName": "Chandan",
+      "creatorUrl": "https://x.com/Chandan_blaster",
+      "tool": "",
+      "genre": "scifi",
+      "duration": "5:05",
+      "date": "2026-12-22",
+      "platform": "x",
+      "url": "https://x.com/Chandan_blaster/status/2135367155864711463",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2135367155864711463",
+      "poster": "assets/posters/2135367155864711463.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "landscape",
+      "description": "Hace 4.000 años unos alienígenas compraron la Tierra por 17 dólares, y ahora vienen a reclamarla. Corto animado de ciencia ficción con estética de cómic retro."
+    },
     {
       "id": "DhIocEZtJYk",
       "title": "Let Whis Enjoy His Tea",
