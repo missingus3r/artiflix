@@ -24,6 +24,25 @@
   ],
   "items": [
     {
+      "id": "pQn745m4k04",
+      "title": "Antimatter Malfunction",
+      "creator": "JohnnyDarrell",
+      "creatorName": "Johnny Darrell",
+      "creatorUrl": "https://www.youtube.com/@JohnnyDarrell",
+      "tool": "",
+      "genre": "scifi",
+      "duration": "0:31",
+      "date": "2026-12-23",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=pQn745m4k04",
+      "embed": "https://www.youtube-nocookie.com/embed/pQn745m4k04",
+      "poster": "assets/posters/pQn745m4k04.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "landscape",
+      "description": "Un reactor de antimateria falla en plena prueba: un arco eléctrico dispara una reacción en cadena y la cámara de seguridad registra la explosión. Del universo de Cobra Blade Detective Agency."
+    },
+    {
       "id": "2135367155864711463",
       "title": "Aliens Bought Earth",
       "creator": "Chandan_blaster",
