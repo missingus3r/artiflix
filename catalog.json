@@ -153,6 +153,25 @@
       "featured": false,
       "orientation": "landscape",
       "description": "Un día llegaron. Nadie sabe de dónde vienen ni qué quieren: criaturas gigantes caminan por nuestras ciudades como si no existiéramos, y la humanidad aprende a vivir bajo su sombra."
+    },
+    {
+      "id": "gSfurNvT0gQ",
+      "title": "The Fall",
+      "creator": "PatrickAssale",
+      "creatorName": "Patrick Assalé",
+      "creatorUrl": "https://www.youtube.com/channel/UCfA6eTg6qEaiP1odiY_m34w",
+      "tool": "Kling 4.5",
+      "genre": "scifi",
+      "duration": "5:11",
+      "date": "2026-12-23",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=gSfurNvT0gQ",
+      "embed": "https://www.youtube-nocookie.com/embed/gSfurNvT0gQ",
+      "poster": "assets/posters/gSfurNvT0gQ.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "landscape",
+      "description": "Después de un encuentro aterrador en el Golden Gate, una familia pelea por sobrevivir mientras San Francisco se hunde en el caos. Cine catástrofe de ciencia ficción con ambición de superproducción, con cada plano generado con Kling 4.5."
     }
   ],
   "platforms": [
