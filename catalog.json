@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "genres": [
     {
       "key": "anime",
@@ -172,6 +172,25 @@
       "featured": false,
       "orientation": "landscape",
       "description": "Después de un encuentro aterrador en el Golden Gate, una familia pelea por sobrevivir mientras San Francisco se hunde en el caos. Cine catástrofe de ciencia ficción con ambición de superproducción, con cada plano generado con Kling 4.5."
+    },
+    {
+      "id": "Dhc21kHhvmY",
+      "title": "The Grotlings",
+      "creator": "solo.aifilms",
+      "creatorName": "Solo",
+      "creatorUrl": "https://www.instagram.com/solo.aifilms/",
+      "tool": "Dreamina",
+      "genre": "comedia",
+      "duration": "3:00",
+      "date": "2026-12-27",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Dhc21kHhvmY/",
+      "embed": "https://www.instagram.com/reel/Dhc21kHhvmY/embed/",
+      "poster": "assets/posters/Dhc21kHhvmY.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "landscape",
+      "description": "En un orfanato gris y descascarado, una pareja elegante viene a adoptar a una de estas criaturitas feas. Comedia muda y grotesca de la serie The Grotlings (17 episodios), hecha entera con Dreamina."
     }
   ],
   "platforms": [
