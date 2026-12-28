@@ -76,7 +76,7 @@
       "embed": "https://www.instagram.com/reel/DhIocEZtJYk/embed/",
       "poster": "assets/posters/DhIocEZtJYk.jpg",
       "restricted": false,
-      "featured": true,
+      "featured": false,
       "orientation": "landscape",
       "description": "Whis toma su té tranquilo en medio de una ciudad destruida. Otro fan film de Dragon Ball de Dreamchase, el de Beerus visits Earth."
     },
@@ -150,7 +150,7 @@
       "embed": "https://www.youtube-nocookie.com/embed/Q8Geb8CzDpc",
       "poster": "assets/posters/Q8Geb8CzDpc.jpg",
       "restricted": false,
-      "featured": false,
+      "featured": true,
       "orientation": "landscape",
       "description": "Un día llegaron. Nadie sabe de dónde vienen ni qué quieren: criaturas gigantes caminan por nuestras ciudades como si no existiéramos, y la humanidad aprende a vivir bajo su sombra."
     },
