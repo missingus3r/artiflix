@@ -210,6 +210,25 @@
       "featured": false,
       "orientation": "landscape",
       "description": "Tres astronautas bajan a un cráter de la Luna donde aparecen ruinas que no deberían estar ahí. Horror cósmico en 4:3 con look de película de los 70, hecho en menos de tres semanas con OpenArt para Wonder Studios; compite en los Chroma Awards."
+    },
+    {
+      "id": "2AGegNK_dAY",
+      "title": "The Last Stop",
+      "creator": "TORVÆL",
+      "creatorName": "Jordan Browne",
+      "creatorUrl": "https://www.youtube.com/@TORVÆL",
+      "tool": "",
+      "genre": "terror",
+      "duration": "8:09",
+      "date": "2026-12-28",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=2AGegNK_dAY",
+      "embed": "https://www.youtube-nocookie.com/embed/2AGegNK_dAY",
+      "poster": "assets/posters/2AGegNK_dAY.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "landscape",
+      "description": "De noche, camino a su casa, un joven se detiene a hablar con una anciana que espera sola en una parada de ómnibus. Lo que empieza como un encuentro común lo sigue hasta su casa. Terror psicológico en 4:3, escrito, dirigido y musicalizado por Jordan Browne."
     }
   ],
   "platforms": [
