@@ -24,6 +24,25 @@
   ],
   "items": [
     {
+      "id": "Yw6kYr_2mVk",
+      "title": "DAY ZERO (tráiler)",
+      "creator": "thenoctuaryfilms",
+      "creatorName": "The Noctuary",
+      "creatorUrl": "https://www.youtube.com/@thenoctuaryfilms",
+      "tool": "Higgsfield",
+      "genre": "terror",
+      "duration": "2:05",
+      "date": "2026-12-29",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Yw6kYr_2mVk",
+      "embed": "https://www.youtube-nocookie.com/embed/Yw6kYr_2mVk",
+      "poster": "assets/posters/Yw6kYr_2mVk.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "landscape",
+      "description": "Tráiler de una serie antológica de zombis que cuenta las primeras 24 horas de un brote mundial. Cada episodio sigue a una persona distinta, en otro lugar, durante el mismo día. La infección viene de un organismo que despierta con el deshielo del permafrost. Escrita y dirigida por Renee Costa."
+    },
+    {
       "id": "2135489505901912191",
       "title": "El juguete Opus 5.6",
       "creator": "MisaDev4",
