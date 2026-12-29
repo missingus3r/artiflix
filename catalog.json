@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "genres": [
     {
       "key": "anime",
@@ -23,6 +23,25 @@
     }
   ],
   "items": [
+    {
+      "id": "2135489505901912191",
+      "title": "El juguete Opus 5.6",
+      "creator": "MisaDev4",
+      "creatorName": "misa",
+      "creatorUrl": "https://x.com/MisaDev4",
+      "tool": "",
+      "genre": "comedia",
+      "duration": "0:25",
+      "date": "2026-12-22",
+      "platform": "x",
+      "url": "https://x.com/MisaDev4/status/2135489505901912191",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2135489505901912191",
+      "poster": "assets/posters/2135489505901912191.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "portrait",
+      "description": "Dos adultos le festejan a la cámara un juguete de bebé que dice \"Opus 5.6\", mientras de fondo un grupo adora a una cabeza robótica gigante. \"No mires para allá, eso no es para vos.\" Sátira sobre los lanzamientos de modelos de IA."
+    },
     {
       "id": "pQn745m4k04",
       "title": "Antimatter Malfunction",
