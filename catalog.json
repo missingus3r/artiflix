@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "genres": [
     {
       "key": "anime",
@@ -23,6 +23,25 @@
     }
   ],
   "items": [
+    {
+      "id": "1u8h1kd",
+      "title": "Life of a Modern Man",
+      "creator": "theaipalace",
+      "creatorName": "Compartido por @theaipalace (autor original sin confirmar)",
+      "creatorUrl": "https://www.instagram.com/theaipalace/",
+      "tool": "",
+      "genre": "comedia",
+      "duration": "1:03",
+      "date": "2026-06-17",
+      "platform": "reddit",
+      "url": "https://www.reddit.com/r/Asmongold/comments/1u8h1kd/life_of_a_modern_man_ai_style/",
+      "embed": "https://embed.reddit.com/r/Asmongold/comments/1u8h1kd/life_of_a_modern_man_ai_style/?embed=true&theme=dark&showtitle=false",
+      "poster": "assets/posters/1u8h1kd.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "landscape",
+      "description": "Sátira en primera persona sobre ser un hombre joven hoy: se gradúa, lo rechazan, los padres le piden que se mude, la casa es impagable, no consigue trabajo y un amigo lo convence de apostar sus ahorros a una criptomoneda."
+    },
     {
       "id": "Yw6kYr_2mVk",
       "title": "DAY ZERO (tráiler)",
