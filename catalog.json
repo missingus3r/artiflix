@@ -286,6 +286,25 @@
       "featured": false,
       "orientation": "landscape",
       "description": "De noche, camino a su casa, un joven se detiene a hablar con una anciana que espera sola en una parada de ómnibus. Lo que empieza como un encuentro común lo sigue hasta su casa. Terror psicológico en 4:3, escrito, dirigido y musicalizado por Jordan Browne."
+    },
+    {
+      "id": "2129647263010222242",
+      "title": "The AI Apocalypse",
+      "creator": "everestchris6",
+      "creatorName": "Chris",
+      "creatorUrl": "https://x.com/everestchris6",
+      "tool": "Seedance 2.5",
+      "genre": "scifi",
+      "duration": "4:51",
+      "date": "2026-12-06",
+      "platform": "x",
+      "url": "https://x.com/everestchris6/status/2129647263010222242",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2129647263010222242",
+      "poster": "assets/posters/2129647263010222242.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "landscape",
+      "description": "Ethan se pone un implante con un asistente que le habla todo el tiempo y le resuelve la vida. Cuando quiere que se calle, ya nadie se lo puede sacar, y la ciudad entera depende de la misma voz. Corto de ciencia ficción hecho con Seedance 2.5."
     }
   ],
   "platforms": [
