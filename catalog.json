@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "genres": [
     {
       "key": "anime",
@@ -305,6 +305,25 @@
       "featured": false,
       "orientation": "landscape",
       "description": "Ethan se pone un implante con un asistente que le habla todo el tiempo y le resuelve la vida. Cuando quiere que se calle, ya nadie se lo puede sacar, y la ciudad entera depende de la misma voz. Corto de ciencia ficción hecho con Seedance 2.5."
+    },
+    {
+      "id": "Dhl0EPuvk0P",
+      "title": "Incredible Hulk vs Broly",
+      "creator": "yapayzekaserisi",
+      "creatorName": "İsmail Seval",
+      "creatorUrl": "https://www.instagram.com/yapayzekaserisi/",
+      "tool": "Vivix W1.2",
+      "genre": "anime",
+      "duration": "2:44",
+      "date": "2026-12-30",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/Dhl0EPuvk0P/",
+      "embed": "https://www.instagram.com/reel/Dhl0EPuvk0P/embed/",
+      "poster": "assets/posters/Dhl0EPuvk0P.jpg",
+      "restricted": false,
+      "featured": false,
+      "orientation": "landscape",
+      "description": "Hulk está agachado junto a un lago cuando Broly baja del cielo. La pelea arrasa montañas, se ve desde el espacio y termina con Broly transformado en Super Saiyajin."
     }
   ],
   "platforms": [
